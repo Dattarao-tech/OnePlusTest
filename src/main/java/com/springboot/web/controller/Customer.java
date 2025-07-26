@@ -1,7 +1,6 @@
 package com.springboot.web.controller;
 
 public class Customer {
-
 	private int custNo;
 	private String name;
 	private String country;
